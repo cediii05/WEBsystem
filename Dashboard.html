@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="dashboard">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCareer | Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <div class="brand-text">
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">STUDENT PORTAL</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="Dashboard.html" class="nav-link active">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="Assessment.html" class="nav-link">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a href="Roadmap.html" class="nav-link">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a href="Resource.html" class="nav-link">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a href="Myprofile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+
+
+        <div class="sidebar-bottom">
+
+            <a href="Login.html" class="signout-link" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="sidebar-user">
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <strong id="sidebarName">User</strong>
+                    <span id="sidebarCourse">Complete your profile</span>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h3>Dashboard</h3>
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="theme-button" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <div class="notification-wrapper">
+                    <button class="icon-button" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                    </button>
+
+                    <div class="notification-popup" id="notificationPopup">
+                        <h3>Notifications</h3>
+                        <p>No new notifications.</p>
+                    </div>
+                </div>
+
+                <button class="top-avatar" id="topAvatar">U</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD BODY -->
+        <section class="dashboard-content">
+
+            <!-- GREETING -->
+            <div class="welcome-section">
+
+                <h1>Welcome, <span id="welcomeName">there</span>.</h1>
+
+                <button class="continue-button" id="continueAssessment">
+                    Start your first assessment
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+
+            <!-- CAREER READINESS BANNER -->
+            <section class="readiness-banner">
+
+                <div class="banner-content">
+
+                    <span class="section-label">CAREER READINESS</span>
+
+                    <h2>Your journey starts here.</h2>
+
+                    <p>
+                        <a href="Myprofile.html">Set up your profile</a>, then take your first skill
+                        assessment to discover your strengths. Your progress and career suggestions
+                        will appear here as you go.
+                    </p>
+
+                    <button class="roadmap-button" id="startAssessment">
+                        Take a skill assessment
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+                <div class="readiness-circle empty" id="readinessCircle">
+                    <div class="circle-inner">
+                        <strong id="readinessValue">—</strong>
+                        <span>Not started</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS CARDS -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-chart-column"></i>
+                    </div>
+
+                    <div class="stat-info">
+                        <span>Technical skills</span>
+                        <div class="stat-value">
+                            <strong>—</strong>
+                            <small>Complete an assessment</small>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-regular fa-user"></i>
+                    </div>
+
+                    <div class="stat-info">
+                        <span>Soft skills</span>
+                        <div class="stat-value">
+                            <strong>—</strong>
+                            <small>Complete an assessment</small>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <div class="stat-info">
+                        <span>Assessments</span>
+                        <div class="stat-value">
+                            <strong>0</strong>
+                            <small>completed</small>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+
+                    <div class="stat-info">
+                        <span>Roadmap</span>
+                        <div class="stat-value">
+                            <strong>—</strong>
+                            <small>Not started</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- LOWER DASHBOARD CARDS -->
+            <section class="dashboard-grid">
+
+                <!-- SKILL PROFILE -->
+                <div class="content-card skill-profile">
+
+                    <div class="card-heading">
+                        <div>
+                            <span class="section-label purple-label">SKILL PROFILE</span>
+                            <h2>Your skills will show up here</h2>
+                        </div>
+
+                        <a href="Results.html">View details</a>
+                    </div>
+
+                    <div class="empty-state">
+                        <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+                        <p>No skill results yet. Take an assessment to see your strengths and areas to grow.</p>
+                        <a href="Assessment.html">Start your first assessment</a>
+                    </div>
+
+                </div>
+
+
+                <!-- CAREER MATCHES -->
+                <div class="content-card career-match">
+
+                    <div class="card-heading">
+
+                        <div>
+                            <span class="section-label purple-label">
+                                CAREER MATCHES
+                            </span>
+                            <h2>Discover careers that fit you</h2>
+                        </div>
+
+                    </div>
+
+                    <p class="career-description">
+                        Complete an assessment first. We'll use your results to suggest career paths.
+                    </p>
+
+                    <button class="career-button" id="viewCareer">
+                        Browse careers
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- RECENT ACTIVITY -->
+            <section class="content-card activity-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="section-label purple-label">RECENT ACTIVITY</span>
+                        <h2>Your recent activity</h2>
+                    </div>
+                    <a href="Results.html">View all</a>
+                </div>
+
+                <div class="empty-state activity-empty-state">
+                    <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                    <p>No activity yet. Your completed assessments and roadmap updates will appear here.</p>
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

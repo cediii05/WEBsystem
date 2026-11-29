@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="roadmap">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Roadmap | SkillCareer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div>
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">STUDENT PORTAL</div>
+
+        <nav class="sidebar-nav">
+
+            <a href="Dashboard.html" class="nav-link">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="Assessment.html" class="nav-link">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a href="Roadmap.html" class="nav-link active">
+                <i class="fa-solid fa-code-branch"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a href="Resource.html" class="nav-link">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a href="Myprofile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="Login.html" class="signout" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="user-profile">
+
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <h4 id="sidebarName">User</h4>
+                    <span id="sidebarCourse">BSIT · 3rd Year</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+        <header class="top-header">
+
+            <div class="header-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <h3>Skill roadmap</h3>
+
+            </div>
+
+            <div class="header-actions">
+
+                <button class="theme-btn" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="top-avatar" id="topAvatar">U</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- PAGE TITLE -->
+            <div class="page-heading">
+
+                <h1>Your path to front-end readiness.</h1>
+
+                <div class="heading-actions">
+
+                    <button class="btn-reset" id="resetProgress">
+                        Reset progress
+                    </button>
+
+                    <button class="btn-primary" id="addGoalBtn">
+                        <i class="fa-solid fa-plus"></i>
+                        Add goal
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROGRESS BANNER -->
+            <section class="progress-banner">
+
+                <div class="progress-circle" id="progressCircle">
+
+                    <div class="circle-inner">
+                        <h2 id="progressPercent">50%</h2>
+                        <span>Complete</span>
+                    </div>
+
+                </div>
+
+                <div class="progress-info">
+
+                    <span class="eyebrow">4-WEEK LEARNING PLAN</span>
+
+                    <h2 id="completedGoals">2 of 4 goals completed</h2>
+
+                    <p>
+                        Complete two more goals to unlock your next milestone.
+                    </p>
+
+                </div>
+
+                <div class="streak-info">
+                    <h2>2 week</h2>
+                    <span>learning streak</span>
+                </div>
+
+            </section>
+
+
+            <!-- GOALS LIST -->
+            <section class="goals-container" id="goalsContainer">
+
+                <!-- WEEK 1 -->
+                <div class="goal-card completed" data-id="1">
+
+                    <div class="goal-check">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div class="goal-details">
+
+                        <span class="week-label">Week 1</span>
+
+                        <h3>Master JavaScript ES6 modules</h3>
+
+                        <p>45 min · Tutorial</p>
+
+                    </div>
+
+                    <div class="goal-actions">
+
+                        <span class="status completed-status">
+                            Completed
+                        </span>
+
+                        <button class="done-btn" disabled>
+                            Done
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="goal-card completed" data-id="2">
+
+                    <div class="goal-check">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div class="goal-details">
+
+                        <span class="week-label">Week 1</span>
+
+                        <h3>Build a responsive portfolio section</h3>
+
+                        <p>2 hrs · Project</p>
+
+                    </div>
+
+                    <div class="goal-actions">
+
+                        <span class="status completed-status">
+                            Completed
+                        </span>
+
+                        <button class="done-btn" disabled>
+                            Done
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WEEK 2 -->
+                <div class="goal-card" data-id="3">
+
+                    <div class="goal-check"></div>
+
+                    <div class="goal-details">
+
+                        <span class="week-label">Week 2</span>
+
+                        <h3>Learn unit testing fundamentals</h3>
+
+                        <p>1.5 hrs · Course</p>
+
+                    </div>
+
+                    <div class="goal-actions">
+
+                        <span class="status progress-status">
+                            In progress
+                        </span>
+
+                        <button class="mark-btn">
+                            Mark complete
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="goal-card" data-id="4">
+
+                    <div class="goal-check"></div>
+
+                    <div class="goal-details">
+
+                        <span class="week-label">Week 2</span>
+
+                        <h3>Practice technical communication</h3>
+
+                        <p>30 min · Exercise</p>
+
+                    </div>
+
+                    <div class="goal-actions">
+
+                        <span class="status progress-status">
+                            In progress
+                        </span>
+
+                        <button class="mark-btn">
+                            Mark complete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state" id="emptyState">
+                <i class="fa-solid fa-list-check"></i>
+                <h3>No learning goals yet</h3>
+                <p>Add a new goal to start building your roadmap.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ADD GOAL MODAL -->
+<div class="modal-overlay" id="goalModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+
+            <h2>Add new goal</h2>
+
+            <button class="close-modal" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <form id="goalForm">
+
+            <label for="goalTitle">Goal title</label>
+
+            <input
+                type="text"
+                id="goalTitle"
+                placeholder="Enter your learning goal"
+                required
+            >
+
+            <div class="form-row">
+
+                <div>
+                    <label for="goalWeek">Week</label>
+
+                    <select id="goalWeek">
+                        <option value="1">Week 1</option>
+                        <option value="2">Week 2</option>
+                        <option value="3">Week 3</option>
+                        <option value="4">Week 4</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="goalDuration">Duration</label>
+
+                    <input
+                        type="text"
+                        id="goalDuration"
+                        placeholder="e.g. 1 hour"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <label for="goalType">Goal type</label>
+
+            <select id="goalType">
+                <option value="Tutorial">Tutorial</option>
+                <option value="Project">Project</option>
+                <option value="Course">Course</option>
+                <option value="Exercise">Exercise</option>
+                <option value="Practice">Practice</option>
+            </select>
+
+            <button type="submit" class="btn-primary submit-goal">
+                Add goal
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="career-match">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Matches | SkillCareer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div>
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">STUDENT PORTAL</p>
+
+        <nav class="navigation">
+
+            <a href="Dashboard.html" class="nav-link">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="Assessment.html" class="nav-link">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link active">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a href="Roadmap.html" class="nav-link">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a href="Resource.html" class="nav-link">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a href="Myprofile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="Login.html" class="sign-out" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="user-profile">
+
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <h4 id="sidebarName">User</h4>
+                    <span id="sidebarCourse">BSIT · 3rd Year</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <h3>Career matches</h3>
+
+            <div class="topbar-actions">
+
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <div class="notification-wrapper">
+
+                    <button class="icon-button" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="notification-popup" id="notificationPopup">
+                        <h4>Notifications</h4>
+                        <p>You have no new notifications.</p>
+                    </div>
+
+                </div>
+
+                <div class="top-avatar" id="topAvatar">U</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="content">
+
+            <div class="page-heading">
+                <h1>Find where your skills fit.</h1>
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="filter-bar">
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search career paths..."
+                    >
+                </div>
+
+                <select id="pathwayFilter">
+                    <option value="all">All pathways</option>
+                    <option value="development">Development</option>
+                    <option value="design">Design</option>
+                    <option value="data">Data</option>
+                    <option value="networking">Networking</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="highest">Highest match</option>
+                    <option value="lowest">Lowest match</option>
+                    <option value="alphabetical">A - Z</option>
+                </select>
+
+            </div>
+
+
+            <!-- CAREER CARDS -->
+            <div class="career-grid" id="careerGrid">
+
+                <!-- FRONT END DEVELOPER -->
+                <div class="career-card"
+                     data-name="Front-end Developer"
+                     data-category="development"
+                     data-match="92">
+
+                    <div class="card-top">
+
+                        <div class="career-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <span class="match-badge">92% match</span>
+
+                    </div>
+
+                    <h3>Front-end Developer</h3>
+
+                    <p class="career-description">
+                        Build accessible, engaging web experiences with
+                        modern JavaScript frameworks.
+                    </p>
+
+                    <div class="aligned-section">
+
+                        <span class="section-label">YOUR ALIGNED SKILLS</span>
+
+                        <div class="skill-tags">
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>UI Design</span>
+                        </div>
+
+                    </div>
+
+                    <div class="strength-row">
+                        <span>Skill to strengthen</span>
+                        <strong>Testing</strong>
+                    </div>
+
+                    <div class="card-actions">
+
+                        <button class="view-btn"
+                            data-career="Front-end Developer">
+                            View details
+                        </button>
+
+                        <button class="save-btn">
+                            Save
+                        </button>
+
+                    </div>
+
+                    <label class="compare-option">
+                        <input type="checkbox" class="compare-checkbox">
+                        Compare
+                    </label>
+
+                </div>
+
+
+                <!-- UI UX DESIGNER -->
+                <div class="career-card"
+                     data-name="UI/UX Designer"
+                     data-category="design"
+                     data-match="86">
+
+                    <div class="card-top">
+
+                        <div class="career-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <span class="match-badge">86% match</span>
+
+                    </div>
+
+                    <h3>UI/UX Designer</h3>
+
+                    <p class="career-description">
+                        Design intuitive digital products grounded in
+                        research and visual systems.
+                    </p>
+
+                    <div class="aligned-section">
+
+                        <span class="section-label">YOUR ALIGNED SKILLS</span>
+
+                        <div class="skill-tags">
+                            <span>Figma</span>
+                            <span>Research</span>
+                            <span>Prototyping</span>
+                        </div>
+
+                    </div>
+
+                    <div class="strength-row">
+                        <span>Skill to strengthen</span>
+                        <strong>Analytics</strong>
+                    </div>
+
+                    <div class="card-actions">
+
+                        <button class="view-btn"
+                            data-career="UI/UX Designer">
+                            View details
+                        </button>
+
+                        <button class="save-btn">
+                            Save
+                        </button>
+
+                    </div>
+
+                    <label class="compare-option">
+                        <input type="checkbox" class="compare-checkbox">
+                        Compare
+                    </label>
+
+                </div>
+
+
+                <!-- DATA ANALYST -->
+                <div class="career-card"
+                     data-name="Data Analyst"
+                     data-category="data"
+                     data-match="78">
+
+                    <div class="card-top">
+
+                        <div class="career-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <span class="match-badge">78% match</span>
+
+                    </div>
+
+                    <h3>Data Analyst</h3>
+
+                    <p class="career-description">
+                        Translate complex data into clear insights that
+                        guide better decisions.
+                    </p>
+
+                    <div class="aligned-section">
+
+                        <span class="section-label">YOUR ALIGNED SKILLS</span>
+
+                        <div class="skill-tags">
+                            <span>SQL</span>
+                            <span>Python</span>
+                            <span>Visualization</span>
+                        </div>
+
+                    </div>
+
+                    <div class="strength-row">
+                        <span>Skill to strengthen</span>
+                        <strong>Statistics</strong>
+                    </div>
+
+                    <div class="card-actions">
+
+                        <button class="view-btn"
+                            data-career="Data Analyst">
+                            View details
+                        </button>
+
+                        <button class="save-btn">
+                            Save
+                        </button>
+
+                    </div>
+
+                    <label class="compare-option">
+                        <input type="checkbox" class="compare-checkbox">
+                        Compare
+                    </label>
+
+                </div>
+
+
+                <!-- CLOUD SUPPORT -->
+                <div class="career-card"
+                     data-name="Cloud Support Associate"
+                     data-category="networking"
+                     data-match="72">
+
+                    <div class="card-top">
+
+                        <div class="career-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <span class="match-badge">72% match</span>
+
+                    </div>
+
+                    <h3>Cloud Support Associate</h3>
+
+                    <p class="career-description">
+                        Keep cloud systems reliable and help teams solve
+                        infrastructure issues.
+                    </p>
+
+                    <div class="aligned-section">
+
+                        <span class="section-label">YOUR ALIGNED SKILLS</span>
+
+                        <div class="skill-tags">
+                            <span>Networking</span>
+                            <span>Linux</span>
+                            <span>Cloud</span>
+                        </div>
+
+                    </div>
+
+                    <div class="strength-row">
+                        <span>Skill to strengthen</span>
+                        <strong>AWS</strong>
+                    </div>
+
+                    <div class="card-actions">
+
+                        <button class="view-btn"
+                            data-career="Cloud Support Associate">
+                            View details
+                        </button>
+
+                        <button class="save-btn">
+                            Save
+                        </button>
+
+                    </div>
+
+                    <label class="compare-option">
+                        <input type="checkbox" class="compare-checkbox">
+                        Compare
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+            <div class="no-results" id="noResults">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <h3>No careers found</h3>
+                <p>Try another search or filter.</p>
+            </div>
+
+
+            <!-- COMPARE BAR -->
+            <div class="compare-bar" id="compareBar">
+
+                <span id="compareCount">0 careers selected</span>
+
+                <button id="compareBtn">Compare careers</button>
+
+                <button id="clearCompare">Clear</button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- CAREER DETAILS MODAL -->
+<div class="modal-overlay" id="detailsModal">
+
+    <div class="modal">
+
+        <button class="close-modal" id="closeModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="career-icon">
+            <i class="fa-solid fa-briefcase"></i>
+        </div>
+
+        <span class="section-label">CAREER DETAILS</span>
+
+        <h2 id="modalTitle">Career title</h2>
+
+        <span class="match-badge" id="modalMatch">92% match</span>
+
+        <p id="modalDescription"></p>
+
+        <h4>Aligned skills</h4>
+        <div class="skill-tags" id="modalSkills"></div>
+
+        <h4>Skill to strengthen</h4>
+        <p id="modalStrength"></p>
+
+        <button class="view-btn" id="modalSave">
+            Save career
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- COMPARE MODAL -->
+<div class="modal-overlay" id="compareModal">
+
+    <div class="modal compare-modal">
+
+        <button class="close-modal" id="closeCompareModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="section-label">CAREER COMPARISON</span>
+
+        <h2>Compare your career matches</h2>
+
+        <div id="compareContent"></div>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

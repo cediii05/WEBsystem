@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="resource">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | SkillCareer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div>
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">STUDENT PORTAL</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="Dashboard.html" class="nav-link">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="Assessment.html" class="nav-link">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a href="Roadmap.html" class="nav-link">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a href="Resource.html" class="nav-link active">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a href="Myprofile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="#" class="signout" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="user-profile">
+
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <h4 id="sidebarName">User</h4>
+                    <span id="sidebarCourse">BSIT · 3rd Year</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <div class="header-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <h3>Resources</h3>
+
+            </div>
+
+            <div class="header-actions">
+
+                <button class="theme-btn" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="top-avatar" id="topAvatar">U</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <div class="page-heading">
+                <h1>Learn from trusted resources.</h1>
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="search-container">
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search resources..."
+                    >
+                </div>
+
+                <select id="categoryFilter">
+                    <option value="all">All</option>
+                    <option value="web">Web Reference</option>
+                    <option value="programming">Programming</option>
+                    <option value="databases">Databases</option>
+                    <option value="networking">Networking</option>
+                    <option value="soft">Soft Skills</option>
+                </select>
+
+            </div>
+
+
+            <!-- RESOURCE CARDS -->
+            <div class="resources-grid" id="resourcesGrid">
+
+
+                <!-- RESOURCE 1 -->
+                <div class="resource-card"
+                     data-category="web"
+                     data-title="MDN Web Docs">
+
+                    <div class="resource-icon">
+                        <i class="fa-regular fa-message"></i>
+                    </div>
+
+                    <div class="resource-details">
+
+                        <span class="resource-category">
+                            Web · Reference
+                        </span>
+
+                        <h3>MDN Web Docs</h3>
+
+                        <p>
+                            Trusted, self-paced learning material selected for BSIT students.
+                        </p>
+
+                    </div>
+
+                    <div class="resource-actions">
+
+                        <button class="bookmark-btn">
+                            <i class="fa-regular fa-bookmark"></i>
+                            Bookmark
+                        </button>
+
+                        <a href="https://developer.mozilla.org/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="open-btn">
+                            Open resource
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESOURCE 2 -->
+                <div class="resource-card"
+                     data-category="programming"
+                     data-title="freeCodeCamp">
+
+                    <div class="resource-icon">
+                        <i class="fa-regular fa-message"></i>
+                    </div>
+
+                    <div class="resource-details">
+
+                        <span class="resource-category">
+                            Programming · Course
+                        </span>
+
+                        <h3>freeCodeCamp</h3>
+
+                        <p>
+                            Trusted, self-paced learning material selected for BSIT students.
+                        </p>
+
+                    </div>
+
+                    <div class="resource-actions">
+
+                        <button class="bookmark-btn">
+                            <i class="fa-regular fa-bookmark"></i>
+                            Bookmark
+                        </button>
+
+                        <a href="https://www.freecodecamp.org/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="open-btn">
+                            Open resource
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESOURCE 3 -->
+                <div class="resource-card"
+                     data-category="databases"
+                     data-title="SQLBolt">
+
+                    <div class="resource-icon">
+                        <i class="fa-regular fa-message"></i>
+                    </div>
+
+                    <div class="resource-details">
+
+                        <span class="resource-category">
+                            Databases · Tutorial
+                        </span>
+
+                        <h3>SQLBolt</h3>
+
+                        <p>
+                            Trusted, self-paced learning material selected for BSIT students.
+                        </p>
+
+                    </div>
+
+                    <div class="resource-actions">
+
+                        <button class="bookmark-btn">
+                            <i class="fa-regular fa-bookmark"></i>
+                            Bookmark
+                        </button>
+
+                        <a href="https://sqlbolt.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="open-btn">
+                            Open resource
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESOURCE 4 -->
+                <div class="resource-card"
+                     data-category="networking"
+                     data-title="Cisco Skills for All">
+
+                    <div class="resource-icon">
+                        <i class="fa-regular fa-message"></i>
+                    </div>
+
+                    <div class="resource-details">
+
+                        <span class="resource-category">
+                            Networking · Course
+                        </span>
+
+                        <h3>Cisco Skills for All</h3>
+
+                        <p>
+                            Trusted, self-paced learning material selected for BSIT students.
+                        </p>
+
+                    </div>
+
+                    <div class="resource-actions">
+
+                        <button class="bookmark-btn">
+                            <i class="fa-regular fa-bookmark"></i>
+                            Bookmark
+                        </button>
+
+                        <a href="https://skillsforall.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="open-btn">
+                            Open resource
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESOURCE 5 -->
+                <div class="resource-card"
+                     data-category="soft"
+                     data-title="Google Technical Writing">
+
+                    <div class="resource-icon">
+                        <i class="fa-regular fa-message"></i>
+                    </div>
+
+                    <div class="resource-details">
+
+                        <span class="resource-category">
+                            Soft skills · Course
+                        </span>
+
+                        <h3>Google Technical Writing</h3>
+
+                        <p>
+                            Trusted, self-paced learning material selected for BSIT students.
+                        </p>
+
+                    </div>
+
+                    <div class="resource-actions">
+
+                        <button class="bookmark-btn">
+                            <i class="fa-regular fa-bookmark"></i>
+                            Bookmark
+                        </button>
+
+                        <a href="https://developers.google.com/tech-writing"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="open-btn">
+                            Open resource
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+            <div class="no-results" id="noResults">
+
+                <i class="fa-solid fa-folder-open"></i>
+
+                <h3>No resources found</h3>
+
+                <p>Try searching for another resource or category.</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="results">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillCareer | My Results</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div class="brand-text">
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+
+        </div>
+
+        <p class="sidebar-label">STUDENT PORTAL</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="Dashboard.html" class="nav-link">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="Assessment.html" class="nav-link">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link active">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a href="Roadmap.html" class="nav-link">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a href="Resource.html" class="nav-link">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a href="Myprofile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <a href="#" class="signout-link" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="sidebar-user">
+
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <strong id="sidebarName">User</strong>
+                    <span id="sidebarCourse">BSIT · 3rd Year</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <h3>My results</h3>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="theme-button" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <div class="notification-wrapper">
+
+                    <button class="icon-button" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="notification-popup" id="notificationPopup">
+                        <h3>Notifications</h3>
+                        <p>No new notifications.</p>
+                    </div>
+
+                </div>
+
+                <button class="top-avatar" id="topAvatar">U</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- RESULTS CONTENT -->
+
+        <section class="results-content">
+
+
+            <!-- PAGE HEADING -->
+
+            <div class="page-heading">
+
+                <h1>Your assessment results</h1>
+
+                <div class="heading-actions">
+
+                    <button class="export-button" id="exportReport" disabled>
+                        <i class="fa-solid fa-download"></i>
+                        Export report
+                    </button>
+
+                    <button class="retake-button" id="retakeAssessment">
+                        Take assessment
+                    </button>
+
+                </div>
+
+            </div>
+
+            <section class="results-empty" id="emptyResults" hidden>
+                <div class="empty-icon">
+                    <i class="fa-solid fa-chart-column" aria-hidden="true"></i>
+                </div>
+                <h2 id="emptyHeading">No assessment results yet</h2>
+                <p id="emptyDescription">
+                    Complete the Core IT readiness assessment to see your score, skill breakdown, and personalized insights.
+                </p>
+                <a class="retake-button" href="Assessment.html">Take your first assessment</a>
+            </section>
+
+            <div id="resultsData" hidden>
+
+            <!-- OVERALL SCORE BANNER -->
+
+            <section class="overall-card">
+
+                <div class="overall-content">
+
+                    <span class="section-label">
+                        OVERALL SCORE
+                    </span>
+
+                    <h2 id="overallHeading">
+                        Assessment complete
+                    </h2>
+
+                    <p id="overallDescription">
+                        Your result is based on your completed assessment.
+                    </p>
+
+                    <div class="score-comparison">
+
+                        <span>
+                            Group average
+                            <strong id="cohortAverage">Not available</strong>
+                        </span>
+
+                        <span>
+                            Your score
+                            <strong id="yourScore">—</strong>
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CIRCULAR SCORE -->
+
+                <div class="overall-circle"
+                     id="overallCircle"
+                     style="--score:0">
+
+                    <div class="circle-inner">
+
+                        <strong id="circleScore">—</strong>
+
+                        <span>Overall</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RESULTS GRID -->
+
+            <div class="results-grid">
+
+
+                <!-- CATEGORY BREAKDOWN -->
+
+                <section class="result-card performance-card">
+
+                    <span class="section-label">
+                        CATEGORY BREAKDOWN
+                    </span>
+
+                    <h2>Skill performance</h2>
+
+
+                    <div class="skill-bars" id="skillBars"></div>
+                    <p class="empty-breakdown" id="emptyBreakdown" hidden>
+                        Skill breakdown is unavailable for this saved assessment.
+                    </p>
+
+                </section>
+
+
+
+                <!-- PERSONALIZED INSIGHTS -->
+
+                <section class="result-card insight-card">
+
+                    <span class="section-label">
+                        PERSONALIZED INSIGHT
+                    </span>
+
+                    <h2>What to focus on next</h2>
+
+
+                    <!-- STRENGTH -->
+
+                    <div class="insight-box strength-box" id="strengthInsight">
+
+                        <div class="insight-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div class="insight-text">
+
+                            <strong id="strengthTitle">Strength</strong>
+
+                            <p id="strengthDescription"></p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- GROWTH AREA -->
+
+                    <div class="insight-box growth-box" id="growthInsight">
+
+                        <div class="insight-icon">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+
+                        <div class="insight-text">
+
+                            <strong id="growthTitle">Growth area</strong>
+
+                            <p id="growthDescription"></p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ROADMAP BUTTON -->
+
+                    <a href="Roadmap.html" class="roadmap-button" id="roadmapLink">
+
+                        Open skill roadmap
+
+                    </a>
+                    <p class="empty-breakdown" id="emptyInsights" hidden>
+                        Complete an assessment with category scores to get personalized insights.
+                    </p>
+
+                </section>
+
+            </div>
+
+
+            <!-- ADDITIONAL RESULTS INFORMATION -->
+
+            <section class="result-card summary-card">
+
+                <div class="summary-heading">
+
+                    <div>
+                        <span class="section-label">ASSESSMENT SUMMARY</span>
+                        <h2>Your assessment overview</h2>
+                    </div>
+
+                    <span class="completed-badge">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span id="summaryBadge">Completed</span>
+                    </span>
+
+                </div>
+
+
+                <div class="summary-grid">
+
+                    <div class="summary-item">
+                        <span>Assessment</span>
+                        <strong>Core IT readiness</strong>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Total categories</span>
+                        <strong id="summaryCategories">—</strong>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Correct answers</span>
+                        <strong id="summaryAnswered">—</strong>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Assessment status</span>
+                        <strong id="summaryStatus">Completed</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="app.js"></script>
+
+</body>
+</html>

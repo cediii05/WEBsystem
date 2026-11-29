@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="assessment">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCareer | Skill Assessment</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div class="brand-text">
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">STUDENT PORTAL</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="Dashboard.html" class="nav-link">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="Assessment.html" class="nav-link active">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a href="Roadmap.html" class="nav-link">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a href="Resource.html" class="nav-link">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a href="Myprofile.html" class="nav-link">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <a href="#" class="signout-link" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="sidebar-user">
+
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <strong id="sidebarName">User</strong>
+                    <span id="sidebarCourse">BSIT · 3rd Year</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <h3>Skill assessment</h3>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="theme-button" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <div class="notification-wrapper">
+
+                    <button class="icon-button" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="notification-popup" id="notificationPopup">
+                        <h3>Notifications</h3>
+                        <p>No new notifications.</p>
+                    </div>
+
+                </div>
+
+                <button class="top-avatar" id="topAvatar">U</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ASSESSMENT CONTENT -->
+
+        <section class="assessment-content">
+
+            <!-- PAGE TITLE -->
+
+            <div class="page-heading">
+
+                <h1>Core IT readiness</h1>
+
+                <button class="save-button" id="saveProgress" disabled>
+                    <i class="fa-regular fa-bookmark"></i>
+                    Save progress
+                </button>
+
+            </div>
+
+            <p class="assessment-status" id="assessmentStatus" role="status" aria-live="polite">
+                Loading assessment questions...
+            </p>
+
+            <!-- ASSESSMENT LAYOUT -->
+
+            <div class="assessment-layout" id="assessmentLayout" hidden>
+
+                <!-- LEFT PROGRESS PANEL -->
+
+                <aside class="progress-card">
+
+                    <span class="section-label purple-label">
+                        YOUR PROGRESS
+                    </span>
+
+                    <h2 id="progressPercentage">0%</h2>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <p class="question-count" id="questionCount"></p>
+
+
+                    <!-- CATEGORY LIST -->
+
+                    <div class="category-list" id="categoryList">
+                    </div>
+
+                </aside>
+
+
+                <!-- RIGHT QUESTION PANEL -->
+
+                <section class="question-card" id="questionCard">
+
+                    <div class="question-top">
+
+                        <span class="section-label purple-label"
+                              id="questionCategory">
+                            
+                        </span>
+
+                        <span class="question-type">Single choice</span>
+
+                    </div>
+
+
+                    <h2 class="question-title" id="questionTitle"></h2>
+
+
+                    <!-- ANSWERS -->
+
+                    <div class="answer-list" id="answerList"></div>
+
+
+                    <!-- QUESTION FOOTER -->
+
+                    <div class="question-footer">
+
+                        <span class="answer-status" id="answerStatus">
+                            Select your answer to continue.
+                        </span>
+
+                        <div class="question-buttons">
+
+                            <button class="previous-button" id="previousQuestion">
+                                <i class="fa-solid fa-arrow-left"></i>
+                                Previous
+                            </button>
+
+                            <button class="next-button" id="nextQuestion">
+                                Next question
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                            <button class="finish-button hidden" id="finishAssessment">
+                                Finish assessment
+                                <i class="fa-solid fa-check"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- COMPLETION MODAL -->
+
+<div class="modal-overlay" id="completionModal">
+
+    <div class="completion-modal">
+
+        <div class="completion-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <h2>Assessment completed!</h2>
+
+        <p id="completionMessage">
+            Your score and category results are ready.
+        </p>
+
+        <div class="completion-score">
+            <span>Your score</span>
+            <strong id="completedCount">0 / 0</strong>
+        </div>
+
+        <button id="closeModal" class="modal-button">
+            Back to dashboard
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

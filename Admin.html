@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="admin">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCareer - Admin Console</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div>
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">STUDENT PORTAL</div>
+
+        <nav class="navigation">
+
+            <a class="nav-link" href="Dashboard.html">
+                <i class="fa-solid fa-border-all"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a class="nav-link" href="Assessment.html">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Skill assessment</span>
+                <span class="new-badge">New</span>
+            </a>
+
+            <a class="nav-link" href="Results.html">
+                <i class="fa-solid fa-chart-column"></i>
+                <span>My results</span>
+            </a>
+
+            <a class="nav-link" href="CareerMatch.html">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Career matches</span>
+            </a>
+
+            <a class="nav-link" href="Roadmap.html">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Skill roadmap</span>
+            </a>
+
+            <a class="nav-link" href="Resource.html">
+                <i class="fa-regular fa-message"></i>
+                <span>Resources</span>
+            </a>
+
+            <a class="nav-link" href="Myprofile.html">
+                <i class="fa-regular fa-user"></i>
+                <span>My profile</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-label admin-label">ADMINISTRATION</div>
+
+        <nav class="navigation">
+            <a href="Admin.html" class="nav-link active">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin console</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="Login.html" class="sign-out" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Sign out</span>
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="user-profile">
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div>
+                    <strong id="sidebarName">Administrator</strong>
+                    <span id="sidebarCourse">SkillCareer admin</span>
+                </div>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <h3>Admin console</h3>
+
+            <div class="topbar-right">
+
+                <button class="theme-button" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <button class="icon-button" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="top-avatar" id="topAvatar">A</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <section class="content">
+
+            <h1>System overview.</h1>
+            <p class="admin-feedback" id="adminFeedback" role="status" aria-live="polite"></p>
+
+            <!-- ADMIN TABS -->
+            <div class="admin-tabs">
+
+                <button class="tab active" data-tab="dashboard">
+                    Dashboard
+                </button>
+
+                <button class="tab" data-tab="students">
+                    Students
+                </button>
+
+                <button class="tab" data-tab="assessments">
+                    Assessments
+                </button>
+
+                <button class="tab" data-tab="questions">
+                    Questions
+                </button>
+
+                <button class="tab" data-tab="careers">
+                    Careers
+                </button>
+
+                <button class="tab" data-tab="resources">
+                    Resources
+                </button>
+
+            </div>
+
+
+            <!-- DASHBOARD TAB -->
+            <div class="tab-content active" id="dashboard">
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+
+                        <div>
+                            <span>Registered students</span>
+                            <div class="stat-number">
+                                <span id="adminStudentCount">—</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+
+                        <div>
+                            <span>Assessments complete</span>
+                            <div class="stat-number">
+                                <span id="adminAssessmentCount">—</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-chart-column"></i>
+                        </div>
+
+                        <div>
+                            <span>Avg. readiness</span>
+                            <div class="stat-number">
+                                <span id="adminAverageScore">—</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+
+                        <div>
+                            <span>Active roadmaps</span>
+                            <div class="stat-number">
+                                <span id="adminRoadmapCount">—</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHARTS -->
+                <div class="analytics-grid">
+
+                    <!-- READINESS TREND -->
+                    <div class="panel chart-panel">
+
+                        <span class="section-label">
+                            READINESS TREND
+                        </span>
+
+                        <h3>Six-month performance</h3>
+
+                        <div class="chart">
+
+                            <div class="chart-bars" id="adminTrend"></div>
+                            <div class="chart-months" id="adminTrendLabels"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COMMON SKILL GAPS -->
+                    <div class="panel gaps-panel">
+
+                        <span class="section-label">
+                            COMMON SKILL GAPS
+                        </span>
+
+                        <h3>Areas needing support</h3>
+
+                        <div id="adminSkillGaps" class="admin-skill-gaps"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- OTHER ADMIN TABS -->
+            <div class="tab-content placeholder" id="students">
+                <h2>Students</h2>
+                <p>Registered student accounts and assessment summaries.</p>
+                <div class="admin-table-wrap">
+                    <table class="admin-table">
+                        <thead><tr><th>Name</th><th>Student ID</th><th>Email</th><th>Year</th><th>Assessments</th><th>Best score</th></tr></thead>
+                        <tbody id="adminStudentsTable"></tbody>
+                    </table>
+                </div>
+                <p class="admin-empty" id="adminStudentsEmpty" hidden>No student accounts yet.</p>
+            </div>
+
+            <div class="tab-content placeholder" id="assessments">
+                <h2>Assessments</h2>
+                <p>Completed student assessments from the database.</p>
+                <div class="admin-table-wrap">
+                    <table class="admin-table">
+                        <thead><tr><th>Student</th><th>Student ID</th><th>Score</th><th>Completed</th></tr></thead>
+                        <tbody id="adminAssessmentsTable"></tbody>
+                    </table>
+                </div>
+                <p class="admin-empty" id="adminAssessmentsEmpty" hidden>No completed assessments yet.</p>
+            </div>
+
+            <div class="tab-content placeholder" id="questions">
+                <h2>Assessment questions</h2>
+                <p>Add, edit, or remove multiple-choice questions used by students.</p>
+                <form class="admin-form" id="adminQuestionForm">
+                    <input type="hidden" id="adminQuestionId">
+                    <label>Category<input id="adminQuestionCategory" maxlength="60" required placeholder="e.g. PROGRAMMING"></label>
+                    <label class="full-width">Question<textarea id="adminQuestionText" maxlength="500" required></textarea></label>
+                    <label>Option A<input id="adminQuestionOption0" maxlength="200" required></label>
+                    <label>Option B<input id="adminQuestionOption1" maxlength="200" required></label>
+                    <label>Option C<input id="adminQuestionOption2" maxlength="200" required></label>
+                    <label>Option D<input id="adminQuestionOption3" maxlength="200" required></label>
+                    <label>Correct answer
+                        <select id="adminQuestionCorrect" required>
+                            <option value="0">Option A</option>
+                            <option value="1">Option B</option>
+                            <option value="2">Option C</option>
+                            <option value="3">Option D</option>
+                        </select>
+                    </label>
+                    <div class="admin-form-actions full-width">
+                        <button class="admin-save" type="submit">Save question</button>
+                        <button class="admin-cancel" id="adminQuestionCancel" type="button" hidden>Cancel edit</button>
+                    </div>
+                </form>
+                <div class="admin-table-wrap">
+                    <table class="admin-table">
+                        <thead><tr><th>Category</th><th>Question</th><th>Correct answer</th><th>Actions</th></tr></thead>
+                        <tbody id="adminQuestionsTable"></tbody>
+                    </table>
+                </div>
+                <p class="admin-empty" id="adminQuestionsEmpty" hidden>No assessment questions yet.</p>
+            </div>
+
+            <div class="tab-content placeholder" id="careers">
+                <h2>Careers</h2>
+                <p>Add, edit, or remove career paths offered in the student portal.</p>
+                <form class="admin-form" id="adminCareerForm">
+                    <input type="hidden" id="adminCareerId">
+                    <label>Career name<input id="adminCareerName" maxlength="120" required></label>
+                    <label>Category
+                        <select id="adminCareerCategory" required>
+                            <option value="development">Development</option>
+                            <option value="design">Design</option>
+                            <option value="data">Data</option>
+                            <option value="networking">Networking</option>
+                        </select>
+                    </label>
+                    <label>Match score (%)<input id="adminCareerMatch" type="number" min="0" max="100" value="0" required></label>
+                    <label>Skills (comma separated)<input id="adminCareerSkills" maxlength="500"></label>
+                    <label>Skill to strengthen<input id="adminCareerStrength" maxlength="120"></label>
+                    <label class="full-width">Description<textarea id="adminCareerDescription" maxlength="3000" required></textarea></label>
+                    <div class="admin-form-actions full-width">
+                        <button class="admin-save" type="submit">Save career</button>
+                        <button class="admin-cancel" id="adminCareerCancel" type="button" hidden>Cancel edit</button>
+                    </div>
+                </form>
+                <div class="admin-table-wrap">
+                    <table class="admin-table">
+                        <thead><tr><th>Career</th><th>Category</th><th>Match</th><th>Actions</th></tr></thead>
+                        <tbody id="adminCareersTable"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="tab-content placeholder" id="resources">
+                <h2>Resources</h2>
+                <p>Add, edit, or remove learning resources shown to students.</p>
+                <form class="admin-form" id="adminResourceForm">
+                    <input type="hidden" id="adminResourceId">
+                    <label>Resource title<input id="adminResourceTitle" maxlength="160" required></label>
+                    <label>Category
+                        <select id="adminResourceCategory" required>
+                            <option value="web">Web reference</option>
+                            <option value="programming">Programming</option>
+                            <option value="databases">Databases</option>
+                            <option value="networking">Networking</option>
+                            <option value="soft">Soft skills</option>
+                        </select>
+                    </label>
+                    <label class="full-width">Description<textarea id="adminResourceDescription" maxlength="3000" required></textarea></label>
+                    <label class="full-width">Resource URL<input id="adminResourceUrl" type="url" maxlength="2048" placeholder="https://example.com" required></label>
+                    <div class="admin-form-actions full-width">
+                        <button class="admin-save" type="submit">Save resource</button>
+                        <button class="admin-cancel" id="adminResourceCancel" type="button" hidden>Cancel edit</button>
+                    </div>
+                </form>
+                <div class="admin-table-wrap">
+                    <table class="admin-table">
+                        <thead><tr><th>Resource</th><th>Category</th><th>URL</th><th>Actions</th></tr></thead>
+                        <tbody id="adminResourcesTable"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

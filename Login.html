@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="login">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCareer | Student Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="auth-layout">
+
+    <!-- LEFT SIDE: BRANDING -->
+    <aside class="promo-panel">
+
+        <a class="brand" href="#">
+            <span class="brand-mark">◎</span>
+            <span>
+                <strong>SkillCareer</strong>
+                <small>CTU CONSOLACION CAMPUS</small>
+            </span>
+        </a>
+
+        <section class="promo-copy">
+            <p class="eyebrow">YOUR CAREER STARTS HERE</p>
+
+            <h1>
+                Turn your skills<br>
+                into a future<br>
+                you’re ready for.
+            </h1>
+
+            <p class="promo-description">
+                Assess your strengths, discover best-fit IT careers,
+                and follow a personalized roadmap built around your goals.
+            </p>
+
+            <div class="student-proof">
+                <div class="avatar-stack">
+                    <span>JM</span>
+                    <span>KC</span>
+                    <span>+2k</span>
+                </div>
+
+                <div>
+                    <strong>Built for BSIT students</strong>
+                    <small>Guided by real career-readiness insights</small>
+                </div>
+            </div>
+        </section>
+
+        <div class="slide-indicators">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </aside>
+
+    <!-- RIGHT SIDE: FORMS -->
+    <section class="form-panel">
+
+        <button class="theme-toggle" id="themeToggle" type="button">
+            ☼
+        </button>
+
+        <div class="form-wrap">
+
+            <!-- LOGIN FORM -->
+            <form id="signInForm" class="auth-form">
+
+                <h2>Sign in to SkillCareer</h2>
+
+                <label for="loginEmail">Email or username</label>
+                <input
+                    id="loginEmail"
+                    name="email"
+                    type="text"
+                    placeholder="you@example.com"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="loginPassword">Password</label>
+
+                <div class="password-field">
+                    <input
+                        id="loginPassword"
+                        name="password"
+                        type="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        class="show-password"
+                        type="button"
+                        data-toggle-password="loginPassword"
+                    >◉</button>
+                </div>
+
+                <div class="form-options">
+
+                    <label class="check-label">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Remember me</span>
+                    </label>
+
+                    <a href="#" id="forgotLink">Forgot password?</a>
+
+                </div>
+
+                <button class="primary-button" type="submit">
+                    Sign in<span>›</span>
+                </button>
+
+                <p class="switch-copy">
+                    New BSIT student?
+                    <a href="#" id="showRegister">
+                        Create student account
+                    </a>
+                </p>
+
+                <p class="form-message" id="loginMessage"></p>
+
+            </form>
+
+            <!-- REGISTRATION FORM -->
+            <form id="registerForm" class="auth-form register-form hidden">
+
+                <a href="#" class="back-link" id="backToLogin">
+                    ‹ Back to sign in
+                </a>
+
+                <h2>Create your account</h2>
+
+                <div class="two-columns">
+
+                    <div>
+                        <label for="fullName">Full name</label>
+                        <input
+                            id="fullName"
+                            name="fullName"
+                            type="text"
+                            placeholder="Your full name"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="studentId">Student ID</label>
+                        <input
+                            id="studentId"
+                            name="studentId"
+                            type="text"
+                            placeholder="2025-00001"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <label for="registerEmail">Email address</label>
+                <input
+                    id="registerEmail"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    required
+                >
+
+                <div class="two-columns">
+
+                    <div>
+                        <label for="course">Course</label>
+                        <select id="course" name="course" required>
+                            <option value="BS Information Technology">
+                                BS Information Technology
+                            </option>
+                            <option value="BS Computer Science">
+                                BS Computer Science
+                            </option>
+                            <option value="BS Information Systems">
+                                BS Information Systems
+                            </option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="yearLevel">Year level</label>
+                        <select id="yearLevel" name="yearLevel" required>
+                            <option value="1st Year">1st Year</option>
+                            <option value="2nd Year">2nd Year</option>
+                            <option value="3rd Year">3rd Year</option>
+                            <option value="4th Year">4th Year</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="two-columns">
+
+                    <div>
+                        <label for="registerPassword">Password</label>
+                        <input
+                            id="registerPassword"
+                            name="password"
+                            type="password"
+                            minlength="8"
+                            placeholder="At least 8 characters"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="confirmPassword">Confirm password</label>
+                        <input
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            type="password"
+                            minlength="8"
+                            placeholder="Repeat password"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <label class="check-label terms">
+                    <input type="checkbox" id="agreeTerms" required>
+                    <span>I agree to the Terms and Privacy Notice.</span>
+                </label>
+
+                <button class="primary-button" type="submit">
+                    Create student account
+                </button>
+
+                <p class="form-message" id="registerMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

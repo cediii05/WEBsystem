@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en" data-page="profile">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | SkillCareer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <div>
+                <h2>SkillCareer</h2>
+                <span>CTU CONSOLACION</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">STUDENT PORTAL</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="Dashboard.html" class="nav-link">
+                <i class="fa-solid fa-border-all"></i>
+                Dashboard
+            </a>
+
+            <a href="Assessment.html" class="nav-link">
+                <i class="fa-solid fa-bullseye"></i>
+                Skill assessment
+                <span class="new-badge">New</span>
+            </a>
+
+            <a href="Results.html" class="nav-link">
+                <i class="fa-solid fa-chart-column"></i>
+                My results
+            </a>
+
+            <a href="CareerMatch.html" class="nav-link">
+                <i class="fa-solid fa-briefcase"></i>
+                Career matches
+            </a>
+
+            <a href="Roadmap.html" class="nav-link">
+                <i class="fa-solid fa-diagram-project"></i>
+                Skill roadmap
+            </a>
+
+            <a href="Resource.html" class="nav-link">
+                <i class="fa-regular fa-message"></i>
+                Resources
+            </a>
+
+            <a href="Myprofile.html" class="nav-link active">
+                <i class="fa-regular fa-user"></i>
+                My profile
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <a href="#" class="signout" id="signOut">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Sign out
+            </a>
+
+            <a href="Admin.html" class="admin-access-button" id="adminAccessButton" hidden>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Admin panel</span>
+            </a>
+
+            <div class="user-profile">
+
+                <div class="user-avatar" id="sidebarAvatar">U</div>
+
+                <div class="user-info">
+                    <h4 id="sidebarName">User</h4>
+                    <span id="sidebarCourse">BSIT · 3rd Year</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <h3>My profile</h3>
+            </div>
+
+            <div class="header-actions">
+
+                <button class="theme-btn" id="themeToggle">
+                    <i class="fa-regular fa-sun"></i>
+                    <span>Light</span>
+                </button>
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="top-avatar" id="topAvatar">U</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <p id="profileFeedback" role="status" aria-live="polite" hidden></p>
+
+            <div class="page-heading">
+
+                <h1>Your SkillCareer profile.</h1>
+
+                <button class="edit-btn" id="editProfileBtn">
+                    Edit profile
+                </button>
+
+            </div>
+
+
+            <!-- PROFILE SECTION -->
+            <div class="profile-grid">
+
+                <!-- PROFILE CARD -->
+                <div class="profile-card">
+
+                    <div class="large-avatar" id="profileAvatar">U</div>
+
+                    <h2 id="profileName">User</h2>
+
+                    <p id="profileCourse">
+                        BS Information Technology
+                    </p>
+
+                    <span class="student-status">
+                        <i class="fa-solid fa-circle"></i>
+                        Active student
+                    </span>
+
+                    <div class="profile-stats">
+
+                        <div>
+                            <h3 id="assessmentCount">4</h3>
+                            <span>Assessments</span>
+                        </div>
+
+                        <div>
+                            <h3 id="savedCount">3</h3>
+                            <span>Saved careers</span>
+                        </div>
+
+                        <div>
+                            <h3 id="roadmapProgress">58%</h3>
+                            <span>Roadmap</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ACADEMIC INFORMATION -->
+                <div class="academic-card">
+
+                    <h2>Academic information</h2>
+
+                    <form id="profileForm">
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label>Full name</label>
+                                <input type="text" id="fullName"
+                                value="User" disabled>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Student ID</label>
+                                <input type="text" id="studentId"
+                                value="2023-01482" disabled>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" id="email"
+                                value="you@example.com" disabled>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Year level</label>
+
+                                <select id="yearLevel" disabled>
+                                    <option>1st Year</option>
+                                    <option>2nd Year</option>
+                                    <option selected>3rd Year</option>
+                                    <option>4th Year</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <div class="form-actions" id="formActions">
+
+                            <button type="submit" class="save-btn">
+                                Save changes
+                            </button>
+
+                            <button type="button" class="cancel-btn"
+                            id="cancelEdit">
+                                Cancel
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <div class="password-section">
+                        <button id="changePasswordBtn">
+                            Change password
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ASSESSMENT HISTORY -->
+            <div class="history-card">
+
+                <span class="section-label">ASSESSMENT HISTORY</span>
+
+                <h2>Recent results</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ASSESSMENT</th>
+                                <th>DATE</th>
+                                <th>SCORE</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr><td colspan="4">Loading assessment history...</td></tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- CHANGE PASSWORD MODAL -->
+<div class="modal-overlay" id="passwordModal">
+
+    <div class="modal">
+
+        <button class="close-modal" id="closePasswordModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Change password</h2>
+        <p>Update your account password.</p>
+
+        <form id="passwordForm">
+
+            <label>Current password</label>
+            <input type="password" id="currentPassword"
+            placeholder="Enter current password" required>
+
+            <label>New password</label>
+            <input type="password" id="newPassword"
+            placeholder="Enter new password" required minlength="8">
+
+            <label>Confirm new password</label>
+            <input type="password" id="confirmPassword"
+            placeholder="Confirm new password" required>
+
+            <button type="submit" class="save-btn">
+                Update password
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
